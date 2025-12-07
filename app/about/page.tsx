@@ -1,5 +1,6 @@
 import TeamGrid from "@/components/TeamGrid";
 import Certifications from "@/components/Certifications";
+import CoreValues from "@/components/CoreValues";
 import Image from "next/image";
 
 export default function About() {
@@ -49,6 +50,7 @@ export default function About() {
             </div>
 
             <TeamGrid />
+            <CoreValues />
             <Certifications />
         </div>
     );

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { FaHardHat, FaDraftingCompass, FaClipboardCheck, FaTools, FaCity, FaHome } from 'react-icons/fa';
+import ProcessTimeline from '@/components/ProcessTimeline';
 
 const services = [
     {
@@ -53,6 +54,8 @@ export default function Services() {
                     </div>
                 </div>
             </div>
+
+            <ProcessTimeline />
 
             <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
                 <div className="grid grid-cols-1 gap-x-8 gap-y-16 lg:grid-cols-2">

@@ -1,4 +1,5 @@
 import ContactForm from "@/components/ContactForm";
+import FAQ from "@/components/FAQ";
 import { FaMapMarkerAlt, FaPhone, FaEnvelope } from 'react-icons/fa';
 
 export default function Contact() {
@@ -73,6 +74,7 @@ export default function Contact() {
                     </div>
                 </div>
             </div>
+            <FAQ />
         </div>
     );
 }
